@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A0A0F" />
+  <link rel="icon" type="image/png" href="palate_logo.png" />
+
+  <!-- ===== SEO: Primary Meta ===== -->
+  <title>The Palate — Best Fine Dining Restaurant | Dum Biryani, Tandoori &amp; Coastal Seafood</title>
+  <meta name="description" content="The Palate is an award-winning fine dining restaurant celebrated for authentic dum biryani, clay tandoor kebabs, coastal seafood, and Indo-Chinese cuisine. Reserve your table today for an unforgettable luxury dining experience." />
+  <meta name="keywords" content="The Palate restaurant, best fine dining restaurant, dum biryani, tandoori kebabs, coastal seafood, luxury Indian restaurant, authentic biryani, paneer tikka, pomfret tandoori, mutton seekh kabab, fine dining Mumbai, Indian cuisine restaurant, private dining, family restaurant, restaurant with bar, award winning restaurant" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.thepalaterestaurant.com/" />
+
+  <!-- ===== SEO: Open Graph ===== -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="The Palate — The Art of Fine Dining" />
+  <meta property="og:description" content="Saffron-laced dum biryanis, charcoal-fired tandoor, daily coastal catch. Experience luxury dining at its finest." />
+  <meta property="og:image" content="palate_interior.png" />
+  <meta property="og:url" content="https://www.thepalaterestaurant.com/" />
+
+  <!-- ===== SEO: Twitter Card ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Palate — Fine Dining Excellence" />
+  <meta name="twitter:description" content="Award-winning dum biryani, tandoori, and coastal seafood restaurant." />
+
+  <!-- ===== Security Headers (meta fallbacks) ===== -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+
+  <!-- ===== JSON-LD Restaurant Schema ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "The Palate",
+    "alternateName": "The Palate - The Art of Dining",
+    "description": "Award-winning fine dining restaurant specialising in authentic dum biryani, clay tandoor kebabs, coastal seafood, and Indo-Chinese cuisine.",
+    "url": "https://www.thepalaterestaurant.com",
+    "logo": "https://www.thepalaterestaurant.com/palate_logo.png",
+    "image": "https://www.thepalaterestaurant.com/palate_interior.png",
+    "priceRange": "₹₹₹",
+    "servesCuisine": ["Indian", "Tandoori", "Coastal Seafood", "Indo-Chinese", "Mughlai"],
+    "telephone": "+91-8976052856",
+    "email": "dine@thepalaterestaurant.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4, Hubtown Vedant, 1st Floor, H.M. Marg, Sardar Nagar No. 4, Sion Koliwada",
+      "addressLocality": "Mumbai",
+      "addressRegion": "Maharashtra",
+      "postalCode": "400037",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "19.0491",
+      "longitude": "72.8614"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday","Thursday","Friday","Saturday"], "opens": "00:00", "closes": "01:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday","Thursday","Friday","Saturday"], "opens": "11:00", "closes": "23:45" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday"], "opens": "00:00", "closes": "00:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday"], "opens": "11:00", "closes": "23:45" }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "248",
+      "bestRating": "5"
+    },
+    "review": [
+      { "@type": "Review", "author": { "@type": "Person", "name": "Shravani Ghatwal" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Loved the quality of service, ambience, taste, and price, promotions & discounts at this place." },
+      { "@type": "Review", "author": { "@type": "Person", "name": "Niranjan Jadhav" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Loved the taste at this place." }
+    ],
+    "hasMenu": "https://www.thepalaterestaurant.com/#menu",
+    "reservations": "https://www.thepalaterestaurant.com/#book",
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Private Dining Rooms", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Bar", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Live Kitchen", "value": true }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- GSAP (pinned version, crossorigin for SRI-compatible loading) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <link rel="stylesheet" href="style.css?v=2.0.0" />
+</head>
+<body>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" id="cursorFollower" aria-hidden="true"></div>
+
+  <!-- ===== SCROLL PROGRESS ===== -->
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-hidden="true"></div>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading The Palate">
+    <div class="preloader__inner">
+      <img src="palate_logo.png" alt="The Palate Logo" class="preloader__logo-img" />
+      <span class="preloader__logo-text">THE PALATE</span>
+      <div class="preloader__sub">THE ART OF DINING</div>
+      <div class="preloader__progress">
+        <div class="preloader__bar" id="preloaderBar"></div>
+      </div>
+      <span class="preloader__count" id="preloaderCount">0</span>
+    </div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav__logo" aria-label="The Palate — Home">
+      <img src="palate_logo.png" alt="The Palate logo" class="nav__logo-img" width="44" height="44" />
+      <div class="nav__logo-text-group">
+        <span class="nav__logo-text">THE PALATE</span>
+        <span class="nav__logo-subtext">THE ART OF DINING</span>
+      </div>
+    </a>
+    <div class="nav__links" id="navLinks" role="menubar">
+      <a href="#ambience" class="nav__link" role="menuitem">Dining Space</a>
+      <a href="#menu" class="nav__link" role="menuitem">Menu</a>
+      <a href="#story" class="nav__link" role="menuitem">Our Story</a>
+      <a href="#contact" class="nav__link" role="menuitem">Contact</a>
+    </div>
+    <div class="nav__actions">
+      <button class="nav__hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <button class="mobile-menu__close" id="mobileMenuClose" aria-label="Close menu">✕</button>
+    <div class="mobile-menu__inner">
+      <img src="palate_logo.png" alt="The Palate logo" class="mobile-menu__logo-img" width="70" height="70" />
+      <div class="mobile-menu__logo-text">THE PALATE</div>
+      <div class="mobile-menu__logo-subtext">THE ART OF DINING</div>
+      <div class="mobile-menu__divider"></div>
+      <a href="#ambience" class="mobile-menu__link" role="menuitem">Dining Space</a>
+      <a href="#menu" class="mobile-menu__link" role="menuitem">Menu</a>
+      <a href="#story" class="mobile-menu__link" role="menuitem">Our Story</a>
+      <a href="#contact" class="mobile-menu__link" role="menuitem">Contact</a>
+      <a href="#book" class="btn btn--gold mobile-menu__book">Reserve a Table</a>
+    </div>
+  </div>
+
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero" aria-label="Welcome to The Palate">
+    <div class="hero__bg-image" id="heroBg" role="img" aria-label="The Palate fine dining ambience"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="hero__eyebrow-line"></span>
+        <span class="hero__eyebrow-text">Est. 1998 · The Art of Dining</span>
+        <span class="hero__eyebrow-line"></span>
+      </div>
+      <h1 class="hero__title" id="heroTitle">
+        <span class="hero__title-word">Where</span>
+        <em class="hero__title-word hero__title-italic"> Luxury</em>
+        <span class="hero__title-word"> Finds</span>
+        <span class="hero__title-word"> Its</span>
+        <em class="hero__title-word hero__title-italic"> Voice</em>
+      </h1>
+      <p class="hero__subtitle" id="heroSubtitle">
+        Mumbai's finest fine dining destination — authentic dum biryani,<br />
+        charcoal tandoor, and daily coastal catch. Every dish, a memory.
+      </p>
+      <div class="hero__cta" id="heroCta">
+        <a href="#book" class="btn btn--gold" id="heroBookBtn">Reserve a Table</a>
+        <a href="#menu" class="btn btn--ghost" id="heroExploreBtn">
+          <span class="btn__icon">↓</span> Explore Menu
+        </a>
+      </div>
+    </div>
+
+    <!-- Floating stats -->
+    <div class="hero__stats" id="heroStats">
+      <div class="hero__stat">
+        <span class="hero__stat-number" data-target="26">0</span>
+        <span class="hero__stat-label">Years of Excellence</span>
+      </div>
+      <div class="hero__stat-divider"></div>
+      <div class="hero__stat">
+        <span class="hero__stat-number" data-target="80">0</span>
+        <span class="hero__stat-label">Signature Dishes</span>
+      </div>
+      <div class="hero__stat-divider"></div>
+      <div class="hero__stat">
+        <span class="hero__stat-number" data-target="248">0</span>
+        <span class="hero__stat-label">Five-Star Reviews</span>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span class="hero__scroll-text">Scroll to Discover</span>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>THE PALATE FINE DINING</span>
+      <span class="marquee__dot">✦</span>
+      <span>AUTHENTIC DUM BIRYANI</span>
+      <span class="marquee__dot">✦</span>
+      <span>CLAY TANDOOR KEBABS</span>
+      <span class="marquee__dot">✦</span>
+      <span>COASTAL SEAFOOD</span>
+      <span class="marquee__dot">✦</span>
+      <span>INDO-CHINESE ARTISTRY</span>
+      <span class="marquee__dot">✦</span>
+      <span>THE PALATE FINE DINING</span>
+      <span class="marquee__dot">✦</span>
+      <span>AUTHENTIC DUM BIRYANI</span>
+      <span class="marquee__dot">✦</span>
+      <span>CLAY TANDOOR KEBABS</span>
+      <span class="marquee__dot">✦</span>
+      <span>COASTAL SEAFOOD</span>
+      <span class="marquee__dot">✦</span>
+      <span>INDO-CHINESE ARTISTRY</span>
+      <span class="marquee__dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section class="menu" id="menu" aria-labelledby="menuHeading">
+    <div class="menu__container">
+      <div class="menu__header">
+        <div class="section-label">Our Menu</div>
+        <h2 class="section-title" id="menuHeading">The Palate Menu</h2>
+        <p class="section-sub">A celebration of spice, craft, and culinary heritage — from the tawa to the tandoor. Every bite tells a story.</p>
+      </div>
+
+      <!-- Chef's Signature Showcase -->
+      <div class="menu__signatures" aria-label="Chef's Signature Dishes">
+        <div class="sig-label">
+          <span class="sig-label__line"></span>
+          <span class="sig-label__text">Chef's Signatures</span>
+          <span class="sig-label__line"></span>
+        </div>
+        <div class="sig-grid">
+          <div class="sig-card" id="sigCard1" data-target-tab="mains" data-target-dish="Royal Dum Biryani">
+            <div class="sig-card__img-wrap">
+              <img src="menu_dum_biryani.png" alt="Royal Dum Biryani — The Palate signature dish" class="sig-card__img" loading="lazy" />
+              <div class="sig-card__overlay">
+                <span class="sig-card__tag">Signature</span>
+              </div>
+            </div>
+            <div class="sig-card__body">
+              <h3 class="sig-card__name">Royal Dum Biryani</h3>
+              <p class="sig-card__desc">Aged basmati layered with saffron, whole spice, and slow-cooked dum-sealed chicken or mutton. Our most celebrated dish.</p>
+              <div class="sig-card__meta">
+                <span class="sig-card__tag-small">Bestseller</span>
+              </div>
+            </div>
+          </div>
+          <div class="sig-card" id="sigCard2" data-target-tab="tnonveg" data-target-dish="Grand Tandoori Platter">
+            <div class="sig-card__img-wrap">
+              <img src="menu_tandoori_platter.png" alt="Sizzling Tandoori Platter — mixed kebabs from clay oven" class="sig-card__img" loading="lazy" />
+              <div class="sig-card__overlay">
+                <span class="sig-card__tag">Chef's Pick</span>
+              </div>
+            </div>
+            <div class="sig-card__body">
+              <h3 class="sig-card__name">Grand Tandoori Platter</h3>
+              <p class="sig-card__desc">Chicken tikka, seekh kabab, malai tikka, and lollipop — an assortment of our finest tandoor-charred masterpieces on a sizzling platter.</p>
+              <div class="sig-card__meta">
+                <span class="sig-card__tag-small">Shared Feast</span>
+              </div>
+            </div>
+          </div>
+          <div class="sig-card" id="sigCard3" data-target-tab="fish" data-target-dish="Coastal Tawa Pomfret">
+            <div class="sig-card__img-wrap">
+              <img src="menu_coastal_seafood.png" alt="Tawa-fried coastal pomfret with Goan masala" class="sig-card__img" loading="lazy" />
+              <div class="sig-card__overlay">
+                <span class="sig-card__tag">Daily Fresh</span>
+              </div>
+            </div>
+            <div class="sig-card__body">
+              <h3 class="sig-card__name">Coastal Tawa Pomfret</h3>
+              <p class="sig-card__desc">Whole silver pomfret in aromatic coastal masala — tawa-seared to golden perfection with kokum, coconut, and curry leaf butter.</p>
+              <div class="sig-card__meta">
+                <span class="sig-card__tag-small">Coastal Special</span>
+              </div>
+            </div>
+          </div>
+          <div class="sig-card" id="sigCard4" data-target-tab="tveg" data-target-dish="Paneer Tikka">
+            <div class="sig-card__img-wrap">
+              <img src="menu_paneer_tikka.png" alt="Smoky charred paneer tikka skewers" class="sig-card__img" loading="lazy" />
+              <div class="sig-card__overlay">
+                <span class="sig-card__tag">Veg Favourite</span>
+              </div>
+            </div>
+            <div class="sig-card__body">
+              <h3 class="sig-card__name">Paneer Tikka</h3>
+              <p class="sig-card__desc">Creamy cottage cheese cubes marinated in saffron and mint, char-grilled in our clay tandoor to a smoky, golden perfection.</p>
+              <div class="sig-card__meta">
+                <span class="sig-card__tag-small">Vegetarian</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== PREMIUM HARDCOPY MENU ===== -->
+
+      <!-- Explore Full Menu Label -->
+      <div class="sig-label" style="margin-top:1rem;margin-bottom:2.5rem;">
+        <span class="sig-label__line"></span>
+        <span class="sig-label__text">Explore Full Menu</span>
+        <span class="sig-label__line"></span>
+      </div>
+
+      <!-- Category Tab Bar -->
+      <div class="menu__tabs" role="tablist" aria-label="Menu categories">
+        <button class="menu__tab menu__tab--active" role="tab" aria-selected="true"
+          aria-controls="tab-soups" id="btn-soups" data-tab="soups">
+          <span class="menu__tab-icon" aria-hidden="true">🍲</span>Soups
+        </button>
+        <button class="menu__tab" role="tab" aria-selected="false"
+          aria-controls="tab-tveg" id="btn-tveg" data-tab="tveg">
+          <span class="menu__tab-icon" aria-hidden="true">🔥</span>Tandoori Veg
+        </button>
+        <button class="menu__tab" role="tab" aria-selected="false"
+          aria-controls="tab-tnonveg" id="btn-tnonveg" data-tab="tnonveg">
+          <span class="menu__tab-icon" aria-hidden="true">🍗</span>Tandoori Non-Veg
+        </button>
+        <button class="menu__tab" role="tab" aria-selected="false"
+          aria-controls="tab-mains" id="btn-mains" data-tab="mains">
+          <span class="menu__tab-icon" aria-hidden="true">🍛</span>Mains &amp; Biryani
+        </button>
+        <button class="menu__tab" role="tab" aria-selected="false"
+          aria-controls="tab-chinese" id="btn-chinese" data-tab="chinese">
+          <span class="menu__tab-icon" aria-hidden="true">🥢</span>Chinese Veg
+        </button>
+        <button class="menu__tab" role="tab" aria-selected="false"
+          aria-controls="tab-fish" id="btn-fish" data-tab="fish">
+          <span class="menu__tab-icon" aria-hidden="true">🐟</span>Fish &amp; Seafood
+        </button>
+      </div>
+
+      <!-- Premium Menu Panels — filled dynamically by script.js -->
+      <div class="menu__panels" id="menuPanels">
+        <div class="menu__panel menu__panel--active" role="tabpanel" id="tab-soups" aria-labelledby="btn-soups"></div>
+        <div class="menu__panel" role="tabpanel" id="tab-tveg" aria-labelledby="btn-tveg" hidden></div>
+        <div class="menu__panel" role="tabpanel" id="tab-tnonveg" aria-labelledby="btn-tnonveg" hidden></div>
+        <div class="menu__panel" role="tabpanel" id="tab-mains" aria-labelledby="btn-mains" hidden></div>
+        <div class="menu__panel" role="tabpanel" id="tab-chinese" aria-labelledby="btn-chinese" hidden></div>
+        <div class="menu__panel" role="tabpanel" id="tab-fish" aria-labelledby="btn-fish" hidden></div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <!-- ===== AMBIENCE — INFRASTRUCTURE SHOWCASE ===== -->
+
+  <section class="ambience" id="ambience" aria-labelledby="ambienceHeading">
+    <div class="ambience__header">
+      <div class="section-label">Our Space</div>
+      <h2 class="section-title" id="ambienceHeading">Step Into<br /><em>The Palate World</em></h2>
+      <p class="ambience__sub">From leather-cushioned booths under warm amber light to a curated bar with the world's finest spirits — every corner is an experience.</p>
+    </div>
+    <div class="ambience__grid">
+      <div class="ambience__card ambience__card--large" id="ambienceCard1">
+        <img src="palate_dining.png" alt="The Palate luxury dining hall — premium leather seating, wooden ceilings, warm ambient lighting" class="ambience__img" loading="lazy" />
+        <div class="ambience__card-overlay">
+          <h3 class="ambience__card-title">The Grand Dining Hall</h3>
+          <p class="ambience__card-desc">Leather-cushioned booths, hand-crafted wooden panels, and warm amber lighting create an intimate yet grand dining atmosphere.</p>
+        </div>
+      </div>
+      <div class="ambience__card" id="ambienceCard2">
+        <img src="palate_bar.png" alt="The Palate curated bar with premium spirits and expert bartenders" class="ambience__img" loading="lazy" />
+        <div class="ambience__card-overlay">
+          <h3 class="ambience__card-title">The Palate Bar</h3>
+          <p class="ambience__card-desc">A handpicked collection of the world's finest whiskeys, wines, and spirits — crafted into unforgettable pairings by our expert bartenders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STORY SECTION ===== -->
+  <section class="story" id="story" aria-labelledby="storyHeading">
+    <div class="story__container">
+      <div class="story__text-col">
+        <div class="story__label">Our Philosophy</div>
+        <h2 class="story__title" id="storyHeading">
+          A Taste for<br />
+          <em>The Extraordinary</em>
+        </h2>
+        <p class="story__body">
+          At The Palate, we believe great dining is not merely about the finest ingredients — it is about the stories carried in every grain of basmati, every coal-kissed kebab, and every slow-cooked dum pot. Our kitchens hum with the wisdom of masters who have spent decades perfecting their craft.
+        </p>
+        <p class="story__body">
+          From our legendary <strong>Dum Biryanis</strong> to the coastal tawa fries, every dish is a pilgrimage — a meditation on heritage, spice, and artistry. We invite you to savour not just a meal, but a memory that lingers long after the last bite.
+        </p>
+        <a href="#menu" class="btn btn--gold story__btn">Explore Our Menu</a>
+      </div>
+      <div class="story__visual-col">
+        <div class="story__img-frame" id="storyFrame">
+          <img src="palate_interior.png" alt="The Palate luxury dining room interior with leather booths and warm ambient lighting" class="story__img" id="storyImg" width="600" height="400" />
+          <div class="story__img-border"></div>
+          <div class="story__badge">
+            <span class="story__badge-num">★★★★★</span>
+            <span class="story__badge-text">Fine Dining Excellence</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARALLAX DIVIDER — BAR ===== -->
+  <div class="parallax-divider" id="parallaxDivider" aria-hidden="true">
+    <div class="parallax-divider__bg" id="parallaxBg"></div>
+    <div class="parallax-divider__content">
+      <blockquote class="parallax-divider__quote">
+        <span class="parallax-divider__quote-mark">"</span>
+        <p>Great cuisine is the art of using the least amount of ingredients to the greatest effect.</p>
+        <footer>— Culinary Philosophy of The Palate</footer>
+      </blockquote>
+    </div>
+  </div>
+
+  <!-- ===== BOOKING SECTION ===== -->
+  <section class="book" id="book" aria-labelledby="bookHeading">
+    <div class="book__container">
+      <div class="book__text">
+        <div class="section-label">Reservations</div>
+        <h2 class="book__title" id="bookHeading">Begin Your<br /><em>Story at The Palate</em></h2>
+        <p class="book__sub">Our team is available to craft a bespoke fine dining experience tailored to your occasion and preferences.</p>
+        <div class="book__contact">
+          <a href="tel:+918976052856" class="book__contact-link">
+            <span>📞</span> +91 89760 52856
+          </a>
+          <a href="mailto:dine@thepalaterestaurant.com" class="book__contact-link">
+            <span>✉️</span> dine@thepalaterestaurant.com
+          </a>
+        </div>
+      </div>
+      <div class="book__form-wrap">
+        <form class="book__form" id="bookForm" novalidate autocomplete="on">
+          <div class="book__form-row">
+            <div class="form-group">
+              <label class="form-label" for="resDate">Date</label>
+              <input class="form-input" type="date" id="resDate" name="resDate" required autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="resTime">Time</label>
+              <select class="form-input form-select" id="resTime" name="resTime" required>
+                <option value="">Select time</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="13:00">01:00 PM</option>
+                <option value="14:00">02:00 PM</option>
+                <option value="19:00">07:00 PM</option>
+                <option value="20:00">08:00 PM</option>
+                <option value="21:00">09:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="book__form-row">
+            <div class="form-group">
+              <label class="form-label" for="guests">Guests</label>
+              <select class="form-input form-select" id="guests" name="guests">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6+">6+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="occasion">Occasion</label>
+              <select class="form-input form-select" id="occasion" name="occasion">
+                <option value="">Select occasion</option>
+                <option value="regular">Regular Dining</option>
+                <option value="birthday">Birthday</option>
+                <option value="anniversary">Anniversary</option>
+                <option value="business">Business Dining</option>
+                <option value="celebration">Celebration</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="guestName">Full Name</label>
+            <input class="form-input" type="text" id="guestName" name="guestName"
+              placeholder="Your full name" required maxlength="80"
+              autocomplete="name" pattern="[A-Za-z\s\u0900-\u097F]{2,80}" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input class="form-input" type="email" id="email" name="email"
+              placeholder="your@email.com" required maxlength="100" autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="requests">Special Requests</label>
+            <textarea class="form-input form-textarea" id="requests" name="requests"
+              placeholder="Dietary needs, seating preferences, celebration details…" maxlength="1000"></textarea>
+          </div>
+          <button type="submit" class="btn btn--gold btn--full" id="submitBooking">
+            <span class="btn-text">Reserve a Table</span>
+            <span class="btn-arrow">→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS — REAL GUEST REVIEWS ===== -->
+  <section class="testimonials" aria-labelledby="reviewsHeading">
+    <div class="testimonials__container">
+      <div class="section-label" style="justify-content:center;">Guest Reviews</div>
+      <h2 class="section-title testimonials__title" id="reviewsHeading">Voices of<br /><em>Our Guests</em></h2>
+      <p class="testimonials__sub">Real reviews from our valued guests on Google &amp; Zomato</p>
+
+      <div class="testimonials__track" id="testimonialsTrack">
+
+        <div class="testimonial">
+          <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial__text">"Loved the quality of service, ambience, taste, and price, promotions, &amp; discounts at this place. Absolutely outstanding experience every time!"</blockquote>
+          <div class="testimonial__meta">
+            <strong class="testimonial__name">Shravani Ghatwal</strong>
+            <span class="testimonial__date">June 2024</span>
+            <span class="testimonial__platform">via Zomato</span>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial__text">"The quality of service here is unmatched. The ambience, the taste, everything about this place is top class. A must-visit for any food lover."</blockquote>
+          <div class="testimonial__meta">
+            <strong class="testimonial__name">Mankirat Singh</strong>
+            <span class="testimonial__date">November 2023</span>
+            <span class="testimonial__platform">via Zomato</span>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="testimonial__stars" aria-label="4 out of 5 stars">★★★★☆</div>
+          <blockquote class="testimonial__text">"Loved the quality of service, ambience, safety precautions, taste, and price, promotions &amp; discounts at this place. Would definitely recommend!"</blockquote>
+          <div class="testimonial__meta">
+            <strong class="testimonial__name">Mannat Nandrajog</strong>
+            <span class="testimonial__date">November 2023</span>
+            <span class="testimonial__platform">via Zomato</span>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial__text">"Loved the taste at this place. The biryani and tandoori are absolutely divine. This is the best restaurant I have visited in the city!"</blockquote>
+          <div class="testimonial__meta">
+            <strong class="testimonial__name">Krishika Nandrajog</strong>
+            <span class="testimonial__date">October 2023</span>
+            <span class="testimonial__platform">via Zomato</span>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial__text">"Loved the taste at this place. Each dish was a culinary masterpiece. The Dum Biryani was absolutely aromatic and the chicken tikka was charred to perfection."</blockquote>
+          <div class="testimonial__meta">
+            <strong class="testimonial__name">Swapnil Mhatre</strong>
+            <span class="testimonial__date">October 2024</span>
+            <span class="testimonial__platform">via Google</span>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial__text">"Exceptional food quality and very warm service. The coastal seafood section is a revelation — fresh, flavourful, and beautifully prepared."</blockquote>
+          <div class="testimonial__meta">
+            <strong class="testimonial__name">Niranjan Jadhav</strong>
+            <span class="testimonial__date">August 2024</span>
+            <span class="testimonial__platform">via Google</span>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="testimonial__stars" aria-label="4 out of 5 stars">★★★★☆</div>
+          <blockquote class="testimonial__text">"Great variety on the menu and everything was fresh and flavourful. Will definitely come back for the tandoori section!"</blockquote>
+          <div class="testimonial__meta">
+            <strong class="testimonial__name">Anurag Sharma</strong>
+            <span class="testimonial__date">August 2024</span>
+            <span class="testimonial__platform">via Google</span>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial__text">"The staff goes above and beyond to ensure every guest has an exceptional experience. A true fine dining gem."</blockquote>
+          <div class="testimonial__meta">
+            <strong class="testimonial__name">Kailashchandra Nayak</strong>
+            <span class="testimonial__date">July 2024</span>
+            <span class="testimonial__platform">via Google</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="testimonials__nav" role="group" aria-label="Review navigation">
+        <button class="testimonials__btn" id="prevTestimonial" aria-label="Previous review">←</button>
+        <div class="testimonials__dots" id="testimonialDots" role="tablist" aria-label="Review indicators"></div>
+        <button class="testimonials__btn" id="nextTestimonial" aria-label="Next review">→</button>
+      </div>
+
+      <!-- Rating Summary -->
+      <div class="testimonials__summary">
+        <div class="testimonials__rating-big">4.8</div>
+        <div class="testimonials__rating-stars">★★★★★</div>
+        <div class="testimonials__rating-label">Based on 248+ verified reviews</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contact" role="contentinfo">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo-wrap">
+          <img src="palate_logo.png" alt="The Palate logo" class="footer__logo-img" width="40" height="40" />
+          <div class="footer__logo">THE PALATE</div>
+        </div>
+        <div class="footer__logo-subtext">THE ART OF DINING</div>
+        <p class="footer__tagline">Where Luxury Finds Its Voice</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="The Palate on Instagram">IG</a>
+          <a href="#" class="footer__social" aria-label="The Palate on Facebook">FB</a>
+          <a href="#" class="footer__social" aria-label="The Palate on Zomato">ZO</a>
+          <a href="#" class="footer__social" aria-label="The Palate on Google">G+</a>
+        </div>
+      </div>
+      <div class="footer__links-group">
+        <h4 class="footer__links-title">Explore</h4>
+        <a href="#menu" class="footer__link">Our Menu</a>
+        <a href="#ambience" class="footer__link">Our Space</a>
+        <a href="#story" class="footer__link">Our Story</a>
+        <a href="#book" class="footer__link">Reservations</a>
+      </div>
+      <div class="footer__links-group">
+        <h4 class="footer__links-title">Restaurant</h4>
+        <a href="#" class="footer__link">About Us</a>
+        <a href="#" class="footer__link">Private Dining</a>
+        <a href="#" class="footer__link">The Palate Bar</a>
+        <a href="#" class="footer__link">Careers</a>
+      </div>
+      <div class="footer__links-group">
+        <h4 class="footer__links-title">Contact</h4>
+        <p class="footer__contact-info">4, Hubtown Vedant, 1st Floor,<br />H.M. Marg, Sardar Nagar No. 4,<br />Sion Koliwada, Mumbai 400037</p>
+        <a href="tel:+918976052856" class="footer__link">+91 89760 52856</a>
+        <a href="mailto:dine@thepalaterestaurant.com" class="footer__link">dine@thepalaterestaurant.com</a>
+        <div class="footer__hours-table">
+          <div class="footer__hours-row"><span>Sun / Thu–Sat</span><span>12:00 am–1:30 am &amp; 11:00 am–11:45 pm</span></div>
+          <div class="footer__hours-row"><span>Mon – Wed</span><span>12:00 am–12:30 am &amp; 11:00 am–11:45 pm</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 The Palate Restaurant. All rights reserved.</p>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=2.0.0"></script>
+</body>
+</html>
